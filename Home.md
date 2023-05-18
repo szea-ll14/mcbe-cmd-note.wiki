@@ -11,7 +11,7 @@ Minecraft for Windowsでの確認。
 # ridable.md
 `/ride`コマンドの可不可。
 
-# block_states
+# block_states.json
 ブロック状態の一覧。
 
 <!--
